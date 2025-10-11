@@ -1,0 +1,213 @@
+/**
+ * TulBrand CMS - Heroicons Styles
+ * Estilos para los iconos Heroicons
+ */
+
+/* Estilo base para heroicons */
+.heroicon {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.heroicon-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+}
+
+/* Heroicons en el menú admin */
+#adminmenu .wp-menu-image .heroicon {
+    width: 20px;
+    height: 20px;
+    color: currentColor;
+    margin-top: -2px;
+}
+
+#adminmenu .wp-menu-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* OCULTAR DASHICONS ORIGINALES - Crítico para evitar duplicación */
+#adminmenu .wp-menu-image:before {
+    display: none !important;
+    content: none !important;
+}
+
+#adminmenu .wp-menu-image .dashicons:before {
+    display: none !important;
+    content: none !important;
+}
+
+/* Ocultar el :before de dashicons cuando se usa heroicon */
+.heroicon-wrapper:before,
+.wp-menu-image.heroicon-wrapper:before {
+    content: none !important;
+    display: none !important;
+}
+
+/* Heroicons en submenu */
+#adminmenu .wp-submenu-head .heroicon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Heroicons en la barra de admin */
+#wpadminbar .heroicon {
+    width: 20px;
+    height: 20px;
+    fill: none;
+}
+
+/* Ocultar dashicons originales en admin bar */
+#wpadminbar [class*="dashicons"]:before {
+    display: none !important;
+    content: none !important;
+}
+
+#wpadminbar .ab-icon:before {
+    display: none !important;
+    content: none !important;
+}
+
+/* Heroicons en botones */
+.button .heroicon {
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+    vertical-align: text-bottom;
+}
+
+/* Heroicons en tablas y listas */
+.row-actions .heroicon,
+.post-state .heroicon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Tamaños específicos */
+.heroicon-sm {
+    width: 16px;
+    height: 16px;
+}
+
+.heroicon-md {
+    width: 20px;
+    height: 20px;
+}
+
+.heroicon-lg {
+    width: 24px;
+    height: 24px;
+}
+
+.heroicon-xl {
+    width: 32px;
+    height: 32px;
+}
+
+/* Colores para estados */
+.heroicon-primary {
+    color: var(--tulbrand-primary, #2271b1);
+}
+
+.heroicon-secondary {
+    color: var(--tulbrand-secondary, #135e96);
+}
+
+.heroicon-success {
+    color: #00a32a;
+}
+
+.heroicon-warning {
+    color: #dba617;
+}
+
+.heroicon-danger {
+    color: #d63638;
+}
+
+/* Animaciones opcionales */
+.heroicon-spin {
+    animation: heroicon-spin 1s linear infinite;
+}
+
+@keyframes heroicon-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Ajustes para el menú colapsado */
+.folded #adminmenu .wp-menu-image .heroicon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Ajustes responsive */
+@media screen and (max-width: 782px) {
+    .heroicon {
+        width: 24px;
+        height: 24px;
+    }
+
+    #adminmenu .wp-menu-image .heroicon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+/* Fix para alineación en diferentes contextos */
+.wp-list-table .heroicon {
+    vertical-align: middle;
+    margin-top: -2px;
+}
+
+/* Heroicons en el dashboard */
+.postbox-header .heroicon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+/* Heroicons en notices/avisos */
+.notice .heroicon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+/* Asegurar que los SVG se vean bien */
+.heroicon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Ocultar dashicons completamente cuando hay heroicon */
+.wp-menu-image.heroicon-wrapper .dashicons {
+    display: none !important;
+}
+
+/* Estilos para iconos en el media uploader */
+.media-modal .heroicon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Iconos en tabs */
+.nav-tab .heroicon {
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+    vertical-align: text-bottom;
+}

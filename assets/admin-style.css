@@ -1,0 +1,595 @@
+/**
+ * TulBrand CMS - Admin Styles (Minimalista)
+ * Diseño limpio y moderno en blanco y negro
+ */
+
+/* ============================================
+   VARIABLES CSS
+   ============================================ */
+:root {
+    --tulbrand-black: #000000;
+    --tulbrand-white: #ffffff;
+    --tulbrand-gray-100: #f5f5f5;
+    --tulbrand-gray-200: #e5e5e5;
+    --tulbrand-gray-300: #d4d4d4;
+    --tulbrand-gray-400: #a3a3a3;
+    --tulbrand-gray-500: #737373;
+    --tulbrand-gray-600: #525252;
+    --tulbrand-gray-700: #404040;
+    --tulbrand-gray-800: #262626;
+    --tulbrand-gray-900: #171717;
+}
+
+/* ============================================
+   ADMIN BAR - Barra superior
+   ============================================ */
+#wpadminbar {
+    background: var(--tulbrand-black) !important;
+    border-bottom: 1px solid var(--tulbrand-gray-800);
+    height: 40px;
+}
+
+/* Agregar "TulBrand CMS" en la barra superior */
+#wpadminbar:before {
+    content: "TulBrand CMS";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--tulbrand-white);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 40px;
+    z-index: 1;
+}
+
+#wpadminbar * {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#wpadminbar .ab-item,
+#wpadminbar a.ab-item,
+#wpadminbar > #wp-toolbar span.ab-label,
+#wpadminbar > #wp-toolbar span.noticon {
+    color: var(--tulbrand-white) !important;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+#wpadminbar .ab-icon,
+#wpadminbar .ab-item:before {
+    color: var(--tulbrand-white) !important;
+}
+
+#wpadminbar .menupop .ab-sub-wrapper {
+    background: var(--tulbrand-black) !important;
+    border: 1px solid var(--tulbrand-gray-800);
+    margin-top: 0;
+}
+
+#wpadminbar .ab-submenu .ab-item {
+    color: var(--tulbrand-gray-400) !important;
+    padding: 8px 12px;
+}
+
+#wpadminbar .ab-submenu .ab-item:hover {
+    background: var(--tulbrand-gray-900) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+#wpadminbar .ab-top-menu > li:hover > .ab-item,
+#wpadminbar .ab-top-menu > li.hover > .ab-item,
+#wpadminbar:not(.mobile) .ab-top-menu > li > .ab-item:focus {
+    background: var(--tulbrand-gray-900) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+/* ============================================
+   MENÚ LATERAL
+   ============================================ */
+#adminmenu,
+#adminmenuback,
+#adminmenuwrap {
+    background: var(--tulbrand-white) !important;
+    border-right: 1px solid var(--tulbrand-gray-200);
+}
+
+#adminmenu .wp-submenu {
+    background: var(--tulbrand-gray-100) !important;
+}
+
+#adminmenu a {
+    color: var(--tulbrand-gray-700) !important;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+/* Submenú - Enlaces */
+#adminmenu .wp-submenu a {
+    color: var(--tulbrand-gray-700) !important;
+}
+
+#adminmenu li.menu-top {
+    border-bottom: 1px solid var(--tulbrand-gray-200);
+}
+
+#adminmenu li.menu-top:hover,
+#adminmenu li.opensub > a.menu-top,
+#adminmenu li > a.menu-top:focus {
+    background: var(--tulbrand-black) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+/* Solo el enlace del menú principal (no los submenús) */
+#adminmenu li.menu-top:hover > a.menu-top,
+#adminmenu li.opensub > a.menu-top,
+#adminmenu li > a.menu-top:focus {
+    color: var(--tulbrand-white) !important;
+}
+
+/* Evitar que los submenús hereden el color blanco del padre */
+#adminmenu li.menu-top:hover .wp-submenu a,
+#adminmenu li.opensub .wp-submenu a {
+    color: var(--tulbrand-gray-700) !important;
+}
+
+/* Flecha del menú */
+#adminmenu .wp-menu-arrow,
+#adminmenu .wp-menu-arrow div {
+    background: var(--tulbrand-black) !important;
+}
+
+/* Menú top activo */
+#adminmenu li.current a.menu-top,
+#adminmenu li.wp-has-current-submenu a.wp-has-current-submenu {
+    background: var(--tulbrand-black) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+/* Items actuales en submenú */
+#adminmenu li.wp-has-current-submenu.opensub .wp-submenu li.current a,
+#adminmenu a.wp-has-current-submenu:focus + .wp-submenu li.current a {
+    background: var(--tulbrand-white) !important;
+    color: var(--tulbrand-black) !important;
+}
+
+/* Cabecera del submenú - texto negro */
+#adminmenu .wp-has-current-submenu .wp-submenu .wp-submenu-head {
+    background: transparent !important;
+    color: var(--tulbrand-black) !important;
+    font-weight: 600;
+}
+
+/* Submenú - Hover con buen contraste (mayor especificidad) */
+#adminmenu li.menu-top:hover .wp-submenu a:hover,
+#adminmenu li.opensub .wp-submenu a:hover,
+#adminmenu .wp-submenu a:hover {
+    background: var(--tulbrand-black) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+/* Submenú - Item actual con buen contraste (mayor especificidad) */
+#adminmenu li.menu-top:hover .wp-submenu li.current a,
+#adminmenu li.opensub .wp-submenu li.current a,
+#adminmenu .wp-submenu li.current a {
+    color: var(--tulbrand-black) !important;
+    background: var(--tulbrand-white) !important;
+    font-weight: 600;
+}
+
+/* Iconos del menú */
+#adminmenu div.wp-menu-image {
+    color: var(--tulbrand-gray-600) !important;
+}
+
+#adminmenu li:hover div.wp-menu-image,
+#adminmenu li.wp-has-current-submenu div.wp-menu-image {
+    color: var(--tulbrand-white) !important;
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+#wpbody-content {
+    padding-bottom: 65px;
+}
+
+#wpbody {
+    background: var(--tulbrand-white);
+}
+
+.wrap {
+    margin: 0;
+    padding: 40px;
+}
+
+.wrap h1,
+.wrap h2 {
+    color: var(--tulbrand-black);
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+.wp-core-ui .button,
+.wp-core-ui .button-secondary {
+    background: var(--tulbrand-white) !important;
+    border: 1px solid var(--tulbrand-gray-300) !important;
+    color: var(--tulbrand-black) !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.wp-core-ui .button:hover,
+.wp-core-ui .button-secondary:hover {
+    background: var(--tulbrand-gray-100) !important;
+    border-color: var(--tulbrand-black) !important;
+}
+
+.wp-core-ui .button-primary {
+    background: var(--tulbrand-black) !important;
+    border: 1px solid var(--tulbrand-black) !important;
+    color: var(--tulbrand-white) !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+    font-weight: 600;
+}
+
+.wp-core-ui .button-primary:hover,
+.wp-core-ui .button-primary:focus {
+    background: var(--tulbrand-gray-900) !important;
+    border-color: var(--tulbrand-gray-900) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+/* ============================================
+   FORMULARIOS
+   ============================================ */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="search"],
+input[type="url"],
+textarea,
+select {
+    border: 1px solid var(--tulbrand-gray-300) !important;
+    background: var(--tulbrand-white) !important;
+    color: var(--tulbrand-black) !important;
+    border-radius: 4px;
+    padding: 8px 12px;
+    transition: all 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="search"]:focus,
+input[type="url"]:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--tulbrand-black) !important;
+    box-shadow: 0 0 0 1px var(--tulbrand-black) !important;
+    outline: none;
+}
+
+/* Checkbox y radio */
+input[type="checkbox"],
+input[type="radio"] {
+    border: 1px solid var(--tulbrand-gray-400) !important;
+}
+
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+    background: var(--tulbrand-black) !important;
+    border-color: var(--tulbrand-black) !important;
+}
+
+input[type="checkbox"]:checked::before {
+    content: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path fill="%23ffffff" d="M14.83 4.89l1.34.94-5.81 8.38H9.02L5.78 9.67l1.34-1.25 2.57 2.4z"/></svg>');
+}
+
+/* ============================================
+   TABLAS
+   ============================================ */
+.wp-list-table {
+    border: 1px solid var(--tulbrand-gray-200) !important;
+    background: var(--tulbrand-white);
+}
+
+.wp-list-table thead th,
+.wp-list-table tfoot th {
+    background: var(--tulbrand-gray-100) !important;
+    border-bottom: 1px solid var(--tulbrand-gray-300) !important;
+    color: var(--tulbrand-black) !important;
+    font-weight: 600;
+}
+
+.wp-list-table tbody tr {
+    background: var(--tulbrand-white);
+    border-bottom: 1px solid var(--tulbrand-gray-200);
+}
+
+.wp-list-table tbody tr:hover {
+    background: var(--tulbrand-gray-100) !important;
+}
+
+.widefat thead tr th,
+.widefat tfoot tr th,
+th {
+    border-bottom: 1px solid var(--tulbrand-gray-300) !important;
+}
+
+/* ============================================
+   ENLACES
+   ============================================ */
+a {
+    color: var(--tulbrand-black) !important;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+a:hover,
+a:active,
+a:focus {
+    color: var(--tulbrand-gray-700) !important;
+    opacity: 0.8;
+}
+
+.row-actions a {
+    color: var(--tulbrand-gray-600) !important;
+}
+
+.row-actions a:hover {
+    color: var(--tulbrand-black) !important;
+}
+
+/* ============================================
+   TABS / PESTAÑAS
+   ============================================ */
+.nav-tab {
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    color: var(--tulbrand-gray-600) !important;
+    font-weight: 500;
+    margin: 0;
+}
+
+.nav-tab:hover {
+    background: var(--tulbrand-gray-100) !important;
+    color: var(--tulbrand-black) !important;
+}
+
+.nav-tab-active,
+.nav-tab-active:hover,
+.nav-tab-active:focus {
+    background: var(--tulbrand-white) !important;
+    border: 1px solid var(--tulbrand-gray-300) !important;
+    border-bottom-color: var(--tulbrand-white) !important;
+    color: var(--tulbrand-black) !important;
+    font-weight: 600;
+}
+
+/* ============================================
+   NOTIFICACIONES
+   ============================================ */
+.notice,
+.updated,
+.error,
+.update-nag {
+    border-left: 4px solid var(--tulbrand-black) !important;
+    background: var(--tulbrand-white) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.notice-success,
+div.updated {
+    border-left-color: var(--tulbrand-black) !important;
+}
+
+.notice-error,
+.notice-warning {
+    border-left-color: var(--tulbrand-gray-500) !important;
+}
+
+/* ============================================
+   POSTBOX / WIDGETS
+   ============================================ */
+.postbox {
+    background: var(--tulbrand-white);
+    border: 1px solid var(--tulbrand-gray-200) !important;
+    box-shadow: none !important;
+    border-radius: 4px;
+}
+
+.postbox-header {
+    background: var(--tulbrand-white) !important;
+    border-bottom: 1px solid var(--tulbrand-gray-200) !important;
+}
+
+.postbox-header h2 {
+    color: var(--tulbrand-black) !important;
+    font-weight: 600;
+}
+
+/* Widget de bienvenida personalizado */
+.tulbrand-welcome {
+    padding: 30px;
+    text-align: center;
+}
+
+.tulbrand-welcome h2 {
+    color: var(--tulbrand-black);
+    margin-top: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.tulbrand-welcome p {
+    color: var(--tulbrand-gray-600);
+    font-size: 14px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+#wpfooter {
+    padding: 20px;
+    background: var(--tulbrand-white);
+    border-top: 1px solid var(--tulbrand-gray-200);
+}
+
+#footer-thankyou,
+#footer-upgrade {
+    color: var(--tulbrand-gray-600) !important;
+    font-size: 13px;
+}
+
+/* ============================================
+   METABOXES
+   ============================================ */
+#poststuff .inside {
+    margin: 0;
+    padding: 20px;
+}
+
+.components-panel__header {
+    background: var(--tulbrand-gray-100) !important;
+    border-bottom: 1px solid var(--tulbrand-gray-200) !important;
+}
+
+/* ============================================
+   MEDIA UPLOADER
+   ============================================ */
+.media-frame {
+    border: 1px solid var(--tulbrand-gray-200);
+}
+
+.media-modal-content {
+    background: var(--tulbrand-white);
+}
+
+.media-frame-title {
+    background: var(--tulbrand-white);
+    border-bottom: 1px solid var(--tulbrand-gray-200);
+}
+
+.media-frame-toolbar {
+    background: var(--tulbrand-white);
+    border-top: 1px solid var(--tulbrand-gray-200);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media screen and (max-width: 782px) {
+    .wrap {
+        padding: 20px;
+    }
+
+    #wpadminbar:before {
+        font-size: 12px;
+    }
+}
+
+/* ============================================
+   MENÚ COLAPSADO (FOLDED)
+   ============================================ */
+.folded #adminmenu .wp-menu-name {
+    display: none;
+}
+
+.folded #adminmenu li.menu-top {
+    border-bottom: 1px solid var(--tulbrand-gray-200);
+}
+
+/* Submenú en menú colapsado */
+.folded #adminmenu .wp-submenu {
+    background: var(--tulbrand-gray-100) !important;
+}
+
+/* Enlaces en submenú colapsado */
+.folded #adminmenu .wp-submenu a {
+    color: var(--tulbrand-gray-700) !important;
+}
+
+/* Cabecera del submenú en menú colapsado - NEGRO */
+.folded #adminmenu .wp-submenu .wp-submenu-head {
+    background: transparent !important;
+    color: var(--tulbrand-black) !important;
+    font-weight: 600;
+}
+
+/* Hover en submenú colapsado */
+.folded #adminmenu .wp-submenu a:hover {
+    background: var(--tulbrand-black) !important;
+    color: var(--tulbrand-white) !important;
+}
+
+/* Item actual en submenú colapsado */
+.folded #adminmenu .wp-submenu li.current a {
+    background: var(--tulbrand-white) !important;
+    color: var(--tulbrand-black) !important;
+    font-weight: 600;
+}
+
+/* ============================================
+   MEJORAS ADICIONALES
+   ============================================ */
+
+/* Ocultar elementos de WordPress */
+.wordpress-logo,
+#wp-admin-bar-wp-logo {
+    display: none !important;
+}
+
+/* Pantalla de bienvenida */
+.about-wrap {
+    background: var(--tulbrand-white);
+}
+
+.about-wrap h1 {
+    color: var(--tulbrand-black);
+}
+
+.about-wrap .wp-badge {
+    background: var(--tulbrand-black);
+    color: var(--tulbrand-white);
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--tulbrand-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--tulbrand-gray-400);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--tulbrand-gray-600);
+}
+
+/* Animaciones suaves */
+* {
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Sombras sutiles en elementos flotantes */
+.postbox,
+.notice,
+#wpadminbar .ab-sub-wrapper {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
