@@ -1,0 +1,17 @@
+/* TulBrand — Fancy Animations: estilos del panel en el editor */
+
+/* Panel header con gradiente oscuro */
+.tbl-fancy-panel .components-panel__body-toggle {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%) !important;
+    color: #fff !important;
+    border-radius: 4px !important;
+}
+
+.tbl-fancy-panel .components-panel__body-toggle .components-button__icon {
+    color: #a5b4fc !important;
+}
+
+/* Separador entre controles */
+.tbl-fancy-panel .components-base-control {
+    margin-bottom: 14px;
+}

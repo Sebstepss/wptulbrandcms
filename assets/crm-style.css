@@ -1,0 +1,123 @@
+/**
+ * TulBrand CMS - Estilos del CRM
+ */
+
+.tulbrand-crm-wrap {
+    margin-top: 20px;
+}
+
+/* Contenido */
+.tulbrand-crm-content {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.tulbrand-crm-content table {
+    margin: 0;
+    border: none;
+    box-shadow: none !important;
+}
+
+.tulbrand-crm-content table thead {
+    background: #fafafa;
+}
+
+.tulbrand-crm-content table th {
+    padding: 15px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.tulbrand-crm-content table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.tulbrand-crm-content table tr:hover {
+    background: #f5f5f5;
+}
+
+/* Filtros */
+.tulbrand-crm-filters {
+    margin: 20px 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+.tulbrand-crm-filters form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.tulbrand-crm-filters input[type="text"] {
+    flex: 1;
+    max-width: 400px;
+}
+
+/* Detalles expandibles */
+details summary {
+    padding: 8px 12px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+details[open] summary {
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .tulbrand-crm-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .tulbrand-crm-filters form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tulbrand-crm-filters input[type="text"] {
+        max-width: 100%;
+    }
+}
+
+/* Paginación */
+.tablenav {
+    padding: 15px;
+    background: #fff;
+    border-top: 1px solid #e0e0e0;
+}
+
+.tablenav-pages {
+    text-align: center;
+}
+
+.tablenav-pages .pagination-links {
+    display: inline-flex;
+    gap: 5px;
+}
+
+.tablenav-pages a,
+.tablenav-pages span {
+    padding: 8px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #333;
+    background: #fff;
+    font-weight: 500;
+}
+
+.tablenav-pages .current {
+    background: #333;
+    color: #fff;
+    font-weight: 600;
+}

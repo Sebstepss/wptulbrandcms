@@ -1,0 +1,90 @@
+/* Dynamic Animations – Editor */
+
+.tbl-da-editor-preview {
+    border: 1px dashed #c5c5c5;
+    padding: 12px;
+    background: #f9f9f9;
+    min-height: 56px;
+    overflow: hidden;
+}
+
+.tbl-da-editor-badge {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.tbl-da-editor-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tbl-da-editor-items .tbl-da-item {
+    background: #e2e2e2;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.tbl-da-editor-link-icon {
+    color: #3b82f6;
+    font-size: 11px;
+}
+
+.tbl-da-editor-empty {
+    font-size: 12px;
+    color: #aaa;
+    font-style: italic;
+}
+
+/* Sección label dentro de panels */
+.tbl-da-section-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: #757575;
+    margin: 14px 0 6px;
+}
+
+/* Lista de ítems personalizados */
+.tbl-da-custom-items {
+    margin-top: 8px;
+}
+
+.tbl-da-item-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.tbl-da-item-fields {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.tbl-da-item-fields .components-base-control {
+    margin-bottom: 4px;
+}
+
+.tbl-da-url-field input {
+    font-size: 11px;
+}
+
+.tbl-da-remove-btn {
+    margin-top: 22px;
+    flex-shrink: 0;
+}
+
+.tbl-da-add-btn {
+    margin-top: 4px;
+}

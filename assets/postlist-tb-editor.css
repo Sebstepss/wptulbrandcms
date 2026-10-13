@@ -1,0 +1,22 @@
+/* PostList TB — Editor wrapper */
+.pltb-editor-preview,
+.pltb-editor-wrap {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 120px;
+}
+
+.pltb-ssr-loading {
+    padding: 32px;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border: 1px dashed #ddd;
+}
+
+/* Ensure the block uses the full editor width */
+.wp-block[data-type="tulbrand/postlist-tb"] {
+    width: 100%;
+    max-width: 100%;
+}

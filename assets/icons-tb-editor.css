@@ -1,0 +1,61 @@
+/* Icons TB – Editor */
+
+.tbl-icons-wrapper {
+    padding:    8px 0;
+    min-height: 56px;
+}
+
+.tbl-icon-inner {
+    display:     inline-flex;
+    align-items: center;
+}
+
+/* Preview FA class en el panel */
+.tbl-icons-fa-preview {
+    display:         flex;
+    align-items:     center;
+    justify-content: center;
+    padding:         12px;
+    background:      #f9f9f9;
+    border:          1px dashed #d0d0d0;
+    border-radius:   4px;
+    margin-bottom:   8px;
+    font-size:       32px;
+}
+
+/* Área de subida SVG */
+.tbl-icons-media-wrap {
+    display:        flex;
+    flex-direction: column;
+    gap:            6px;
+    margin:         8px 0;
+}
+
+.tbl-icons-svg-thumb {
+    width:       64px;
+    height:      64px;
+    object-fit:  contain;
+    border:      1px solid #e2e2e2;
+    border-radius: 4px;
+    padding:     4px;
+    background:  #f9f9f9;
+}
+
+.tbl-icons-upload-btn,
+.tbl-icons-remove-btn {
+    align-self: flex-start;
+}
+
+.tbl-icons-empty {
+    font-size:  12px;
+    color:      #aaa;
+    font-style: italic;
+}
+
+/* SVG inline en el preview del editor */
+.tbl-icon-svg-inline svg {
+    width:   100%;
+    height:  100%;
+    fill:    currentColor;
+    display: block;
+}

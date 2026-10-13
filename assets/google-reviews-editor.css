@@ -1,0 +1,95 @@
+/* ============================================================
+   TulBrand CMS – Google Reviews – Editor Styles
+   ============================================================ */
+
+/* ── Wrapper del bloque en el editor ───────────────────────── */
+.tbl-gr-editor-preview {
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    min-height: 200px;
+}
+
+/* ── Sin API Key ────────────────────────────────────────────── */
+.tbl-gr-no-apikey {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #856404;
+}
+
+/* ── Loading ────────────────────────────────────────────────── */
+.tbl-gr-loading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    justify-content: center;
+    color: #555;
+}
+
+/* ── Summary preview en el editor ──────────────────────────── */
+.tbl-gr-summary-preview {
+    margin-bottom: 16px;
+}
+
+/* ── Preview de tarjetas en el editor ──────────────────────── */
+.tbl-gr-editor-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 8px;
+}
+
+/* Placeholder ──────────────────────────────────────────────── */
+.tbl-gr-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 12px;
+    color: #aaa;
+    text-align: center;
+}
+
+/* ── Lista de resultados de búsqueda ───────────────────────── */
+.tbl-gr-search-results {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 8px;
+}
+
+.tbl-gr-search-results li {
+    padding: 10px 14px;
+    cursor: pointer;
+    font-size: 13px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.15s;
+}
+
+.tbl-gr-search-results li:last-child {
+    border-bottom: none;
+}
+
+.tbl-gr-search-results li:hover {
+    background: #f0f6ff;
+    color: #2271b1;
+}
+
+/* ── Tarjeta en el editor (mini) ────────────────────────────── */
+.tbl-gr-editor-preview .tbl-gr-card {
+    transform: none !important;
+    pointer-events: none;
+    font-size: 12px;
+}

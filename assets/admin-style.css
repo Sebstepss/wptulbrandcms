@@ -50,8 +50,8 @@
 
 #wpadminbar .ab-item,
 #wpadminbar a.ab-item,
-#wpadminbar > #wp-toolbar span.ab-label,
-#wpadminbar > #wp-toolbar span.noticon {
+#wpadminbar>#wp-toolbar span.ab-label,
+#wpadminbar>#wp-toolbar span.noticon {
     color: var(--tulbrand-white) !important;
     font-size: 13px;
     transition: all 0.2s ease;
@@ -78,9 +78,9 @@
     color: var(--tulbrand-white) !important;
 }
 
-#wpadminbar .ab-top-menu > li:hover > .ab-item,
-#wpadminbar .ab-top-menu > li.hover > .ab-item,
-#wpadminbar:not(.mobile) .ab-top-menu > li > .ab-item:focus {
+#wpadminbar .ab-top-menu>li:hover>.ab-item,
+#wpadminbar .ab-top-menu>li.hover>.ab-item,
+#wpadminbar:not(.mobile) .ab-top-menu>li>.ab-item:focus {
     background: var(--tulbrand-gray-900) !important;
     color: var(--tulbrand-white) !important;
 }
@@ -115,16 +115,16 @@
 }
 
 #adminmenu li.menu-top:hover,
-#adminmenu li.opensub > a.menu-top,
-#adminmenu li > a.menu-top:focus {
+#adminmenu li.opensub>a.menu-top,
+#adminmenu li>a.menu-top:focus {
     background: var(--tulbrand-black) !important;
     color: var(--tulbrand-white) !important;
 }
 
 /* Solo el enlace del menú principal (no los submenús) */
-#adminmenu li.menu-top:hover > a.menu-top,
-#adminmenu li.opensub > a.menu-top,
-#adminmenu li > a.menu-top:focus {
+#adminmenu li.menu-top:hover>a.menu-top,
+#adminmenu li.opensub>a.menu-top,
+#adminmenu li>a.menu-top:focus {
     color: var(--tulbrand-white) !important;
 }
 
@@ -149,7 +149,7 @@
 
 /* Items actuales en submenú */
 #adminmenu li.wp-has-current-submenu.opensub .wp-submenu li.current a,
-#adminmenu a.wp-has-current-submenu:focus + .wp-submenu li.current a {
+#adminmenu a.wp-has-current-submenu:focus+.wp-submenu li.current a {
     background: var(--tulbrand-white) !important;
     color: var(--tulbrand-black) !important;
 }
@@ -178,14 +178,24 @@
     font-weight: 600;
 }
 
-/* Iconos del menú */
-#adminmenu div.wp-menu-image {
-    color: var(--tulbrand-gray-600) !important;
+/* Iconos del menú — negro en reposo, blanco en hover/activo
+   Los dashicons usan el pseudo-elemento ::before para renderizar el icono mediante fuente */
+#adminmenu div.wp-menu-image,
+#adminmenu div.wp-menu-image::before,
+#adminmenu div.wp-menu-image:before {
+    color: #000000 !important;
 }
 
 #adminmenu li:hover div.wp-menu-image,
-#adminmenu li.wp-has-current-submenu div.wp-menu-image {
-    color: var(--tulbrand-white) !important;
+#adminmenu li:hover div.wp-menu-image::before,
+#adminmenu li:hover div.wp-menu-image:before,
+#adminmenu li.wp-has-current-submenu div.wp-menu-image,
+#adminmenu li.wp-has-current-submenu div.wp-menu-image::before,
+#adminmenu li.wp-has-current-submenu div.wp-menu-image:before,
+#adminmenu li.current div.wp-menu-image,
+#adminmenu li.current div.wp-menu-image::before,
+#adminmenu li.current div.wp-menu-image:before {
+    color: #ffffff !important;
 }
 
 /* ============================================
@@ -592,4 +602,178 @@ div.updated {
 .notice,
 #wpadminbar .ab-sub-wrapper {
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* ============================================
+   EDITOR DE BLOQUES / SITE EDITOR
+   ============================================ */
+/* Se incrementa la especificidad para sobrescribir los estilos dinámicos de Gutenberg / FSE */
+
+body.wp-admin #wpwrap .edit-site-site-hub__title,
+body.wp-admin #wpwrap .edit-site-site-icon__icon,
+.edit-site-site-icon__icon {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    height: 100%;
+    width: 100%;
+}
+
+body.wp-admin #wpwrap .edit-site-site-hub__title .components-button {
+    color: #ffffff !important;
+}
+
+/* Forzar que el título de la barra de documentos sea negro, sobreescribiendo la regla general de color blanco para los elementos del encabezado (#ffffff !important) */
+body.wp-admin #wpwrap .edit-site-header .editor-document-bar__title,
+body.wp-admin #wpwrap .edit-site-header .editor-document-bar__title *,
+body.wp-admin #wpwrap .edit-post-header .editor-document-bar__title,
+body.wp-admin #wpwrap .edit-post-header .editor-document-bar__title *,
+body.wp-admin #wpwrap .editor-document-bar__title,
+body.wp-admin #wpwrap .editor-document-bar__title * {
+    color: #000000 !important;
+}
+
+/* Color para los botones del listado de menús en el sidebar del Site Editor */
+body.wp-admin #wpwrap .edit-site-sidebar-navigation-screen-navigation-menus__content .block-editor-list-view-block-select-button {
+    color: #949494 !important;
+}
+
+body.wp-admin #wpwrap .edit-site-sidebar-button {
+    color: #e0e0e0 !important;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   ADDON CARDS
+   ============================================ */
+.tbl-addons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 24px 0;
+}
+
+.tbl-addon-card {
+    background: var(--tulbrand-white);
+    border: 1px solid var(--tulbrand-gray-200);
+    border-radius: 12px;
+    padding: 22px 22px 18px;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease !important;
+}
+
+.tbl-addon-card:hover {
+    border-color: var(--tulbrand-gray-400);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07) !important;
+}
+
+.tbl-addon-card.tbl-addon-active {
+    border-color: var(--tulbrand-black);
+}
+
+.tbl-addon-icon {
+    width: 46px;
+    height: 46px;
+    background: var(--tulbrand-gray-100);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    font-size: 20px;
+    color: var(--tulbrand-black);
+    flex-shrink: 0;
+}
+
+.tbl-addon-title {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: var(--tulbrand-black) !important;
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+.tbl-addon-desc {
+    font-size: 12.5px;
+    color: var(--tulbrand-gray-500);
+    line-height: 1.55;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.tbl-addon-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--tulbrand-gray-200);
+}
+
+.tbl-addon-dev {
+    font-size: 10.5px;
+    color: var(--tulbrand-gray-400);
+    font-weight: 500;
+    letter-spacing: 0.2px;
+}
+
+/* Toggle Switch */
+.tbl-toggle {
+    position: relative;
+    display: inline-block;
+    width: 42px;
+    height: 23px;
+    cursor: pointer;
+    flex-shrink: 0;
+    margin: 0 !important;
+}
+
+.tbl-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+}
+
+.tbl-toggle-slider {
+    position: absolute;
+    inset: 0;
+    background: var(--tulbrand-gray-300);
+    border-radius: 23px;
+    transition: background 0.22s ease !important;
+    border: none !important;
+}
+
+.tbl-toggle-slider::before {
+    content: '';
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    background: var(--tulbrand-white);
+    border-radius: 50%;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.22s ease !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
+}
+
+.tbl-toggle input:checked + .tbl-toggle-slider {
+    background: var(--tulbrand-black);
+}
+
+.tbl-toggle input:checked + .tbl-toggle-slider::before {
+    transform: translateX(19px);
+}
+
+@media screen and (max-width: 1200px) {
+    .tbl-addons-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .tbl-addons-grid {
+        grid-template-columns: 1fr;
+    }
 }

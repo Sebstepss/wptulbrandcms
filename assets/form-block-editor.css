@@ -1,0 +1,31 @@
+/**
+ * TulBrand CMS - Estilos del Editor de Bloques de Formularios
+ */
+
+/* Estilos del panel de configuración */
+.tulbrand-field-editor {
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.tulbrand-field-editor h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.tulbrand-field-editor hr {
+    margin: 15px 0 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.tulbrand-field-editor .components-base-control {
+    margin-bottom: 15px;
+}
+
+.tulbrand-field-editor .components-button.is-destructive {
+    margin-top: 10px;
+}

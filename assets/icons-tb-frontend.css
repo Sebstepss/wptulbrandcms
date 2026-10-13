@@ -1,0 +1,40 @@
+/* Icons TB – Structural */
+
+.tbl-icons-wrapper {
+    display:     flex;
+    align-items: center;
+}
+
+.tbl-icons-align-left   { justify-content: flex-start; }
+.tbl-icons-align-center { justify-content: center;     }
+.tbl-icons-align-right  { justify-content: flex-end;   }
+
+.tbl-icon-inner {
+    display:         inline-flex;
+    align-items:     center;
+    justify-content: center;
+}
+
+/* Font Awesome */
+.tbl-icon-inner i {
+    font-size:   var(--tbl-icon-size, 48px);
+    line-height: 1;
+    display:     block;
+}
+
+/* SVG inline — fill y tamaño heredan del wrapper */
+.tbl-icon-inner .tbl-icon-svg {
+    width:   var(--tbl-icon-size, 48px);
+    height:  var(--tbl-icon-size, 48px);
+    display: block;
+    fill:    currentColor;
+}
+
+/* Enlace */
+.tbl-icon-link {
+    display:         inline-flex;
+    align-items:     center;
+    justify-content: center;
+    color:           inherit;
+    text-decoration: none;
+}

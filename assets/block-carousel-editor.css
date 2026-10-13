@@ -1,0 +1,38 @@
+/* ============================================================
+   TulBrand CMS – Block Carousel – Editor Styles
+   ============================================================ */
+
+/* Panel de carrusel en el Inspector */
+.tbl-carousel-panel .components-panel__body-title {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.tbl-carousel-panel .tbl-carousel-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Resaltar el grupo en el editor cuando el carrusel está activo */
+.wp-block-group.tbl-carousel-enabled {
+    outline: 2px dashed #6c63ff;
+    outline-offset: 4px;
+    position: relative;
+}
+
+.wp-block-group.tbl-carousel-enabled::before {
+    content: "🎠 Carrusel activo";
+    position: absolute;
+    top: -22px;
+    left: 0;
+    background: #6c63ff;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px 4px 0 0;
+    z-index: 10;
+    pointer-events: none;
+}

@@ -1,0 +1,199 @@
+/* =====================================================
+   TulBrand CMS — CPT Carousel Frontend Styles
+   ===================================================== */
+
+.tbl-cpt-carousel-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    user-select: none;
+    padding-bottom: 48px;
+    box-sizing: border-box;
+}
+
+/* Track */
+.tbl-carousel-track-wrap {
+    overflow: hidden;
+    width: 100%;
+}
+
+.tbl-carousel-track {
+    display: flex;
+    transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+    align-items: stretch;
+}
+
+/* Slide */
+.tbl-carousel-slide {
+    flex-shrink: 0;
+    box-sizing: border-box;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.tbl-carousel-slide:hover {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Item clickeable (enlace completo al post) */
+.tbl-slide-clickable {
+    cursor: pointer;
+}
+
+.tbl-slide-full-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    text-decoration: none;
+    border-radius: inherit;
+}
+
+/* Imagen */
+.tbl-slide-image {
+    margin-bottom: 16px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.tbl-slide-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Cuerpo */
+.tbl-slide-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tbl-slide-title {
+    margin: 0;
+    /* Color opcional: solo se aplica si el usuario lo eligíó en el editor.
+       Si --tbl-title-color no está definida, usa currentColor (hereda del tema). */
+    color: var(--tbl-title-color, currentColor);
+}
+
+.tbl-slide-excerpt {
+    margin: 0;
+    color: var(--tbl-text-color, currentColor);
+}
+
+.tbl-slide-meta {
+    font-size: 13px;
+}
+
+.tbl-meta-image img {
+    border-radius: 6px;
+    width: 100%;
+}
+
+.tbl-meta-link a {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.tbl-meta-text {
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+/* Botón */
+.tbl-slide-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 20px;
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 6px;
+    align-self: flex-start;
+    transition: opacity 0.2s;
+}
+
+.tbl-slide-button:hover {
+    opacity: 0.85;
+    color: #fff !important;
+}
+
+/* Flechas de navegación */
+.tbl-carousel-arrow {
+    position: absolute;
+    top: calc(50% - 24px);
+    background: #fff;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    padding: 0;
+}
+
+.tbl-carousel-arrow:hover {
+    background: var(--tbl-nav-color, #000);
+    color: #fff !important;
+    border-color: var(--tbl-nav-color, #000) !important;
+}
+
+.tbl-prev {
+    left: 10px;
+}
+
+.tbl-next {
+    right: 10px;
+}
+
+/* Dots */
+.tbl-carousel-dots {
+    position: absolute;
+    bottom: 14px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+
+.tbl-carousel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: all 0.25s;
+    border: none;
+    padding: 0;
+}
+
+.tbl-carousel-dot.active {
+    background: var(--tbl-nav-color, #000);
+    transform: scale(1.35);
+}
+
+/* Sin imagen */
+.tbl-slide-no-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3f4f6;
+    color: #d1d5db;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .tbl-carousel-arrow {
+        width: 32px;
+        height: 32px;
+    }
+}
